@@ -18,6 +18,7 @@ class Presencestate extends Modules{
 
 	function __construct($Modules) {
 		$this->Modules = $Modules;
+		$this->UCP = $this->Modules->UCP;
 		$this->device = $this->Modules->getDefaultDevice();
 		$this->states = $this->UCP->FreePBX->Presencestate->getAllStates();
 		$this->types = $this->UCP->FreePBX->Presencestate->getAllTypes();
