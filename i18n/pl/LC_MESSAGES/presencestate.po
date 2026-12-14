@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-06 07:20-0400\n"
+"POT-Creation-Date: 2026-12-14 01:56-0500\n"
 "PO-Revision-Date: 2023-11-29 00:01+0000\n"
 "Last-Translator: Szymon Wysokinski <szymon.wysokinski@sqspolska.pl>\n"
 "Language-Team: Polish <http://weblate.freepbx.org/projects/freepbx/"
@@ -62,11 +62,11 @@ msgstr "Usuń"
 msgid "Do Not Change"
 msgstr "Nie zmieniaj"
 
-#: ucp/Presencestate.class.php:257
+#: ucp/Presencestate.class.php:258
 msgid "Do Not Disturb"
 msgstr "Nie przeszkadzać"
 
-#: ucp/Presencestate.class.php:256
+#: ucp/Presencestate.class.php:257
 msgid "Do Nothing"
 msgstr "Nie rób nic"
 
@@ -78,7 +78,7 @@ msgstr "Włącz obecność"
 msgid "Extended Away"
 msgstr "Nieobecny rozszerzony"
 
-#: ucp/Presencestate.class.php:258
+#: ucp/Presencestate.class.php:259
 msgid "Findme/Follow Me"
 msgstr "Znajdź mnie/Podążaj za mną"
 
@@ -122,12 +122,12 @@ msgstr "Opcjonalna wiadomość"
 msgid "Optional message, example: Lunch"
 msgstr "Opcjonalna wiadomość, przykładowo: Obiad"
 
-#: ucp/Presencestate.class.php:181 ucp/Presencestate.class.php:191
-#: ucp/Presencestate.class.php:230
+#: ucp/Presencestate.class.php:182 ucp/Presencestate.class.php:192
+#: ucp/Presencestate.class.php:231
 msgid "Presence"
 msgstr "Obecność"
 
-#: ucp/Presencestate.class.php:264
+#: ucp/Presencestate.class.php:265
 msgid "Presence Settings"
 msgstr "Ustawienia obecności"
 
@@ -136,7 +136,7 @@ msgstr "Ustawienia obecności"
 msgid "Presence State"
 msgstr "Status obecności"
 
-#: ucp/Presencestate.class.php:212
+#: ucp/Presencestate.class.php:213
 msgid "Presence State is not enabled for this user."
 msgstr ""
 
@@ -156,7 +156,7 @@ msgstr "Typ obecności"
 msgid "Submit"
 msgstr "Zatwierdź"
 
-#: ucp/Presencestate.class.php:216
+#: ucp/Presencestate.class.php:217
 msgid "This user doesn't have a default extension."
 msgstr ""
 

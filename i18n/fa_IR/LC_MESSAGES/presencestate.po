@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-06 07:20-0400\n"
+"POT-Creation-Date: 2026-12-14 01:56-0500\n"
 "PO-Revision-Date: 2016-10-08 12:16+0200\n"
 "Last-Translator: psdk <hyavari26@gmail.com>\n"
 "Language-Team: Persian (Iran) <http://weblate.freepbx.org/projects/freepbx/"
@@ -61,11 +61,11 @@ msgstr "حذف"
 msgid "Do Not Change"
 msgstr "تغییر ندهید"
 
-#: ucp/Presencestate.class.php:257
+#: ucp/Presencestate.class.php:258
 msgid "Do Not Disturb"
 msgstr "مزاحم نشوید (DND)"
 
-#: ucp/Presencestate.class.php:256
+#: ucp/Presencestate.class.php:257
 msgid "Do Nothing"
 msgstr "هیچ کاری نکنید"
 
@@ -77,7 +77,7 @@ msgstr "فعال کردن حضور"
 msgid "Extended Away"
 msgstr "خیلی دور"
 
-#: ucp/Presencestate.class.php:258
+#: ucp/Presencestate.class.php:259
 msgid "Findme/Follow Me"
 msgstr "مرا پیدا کن/مرا دنبال کن"
 
@@ -122,12 +122,12 @@ msgstr "پیام اختیاری"
 msgid "Optional message, example: Lunch"
 msgstr "پیام اختیاری، مثال: زمان نهار"
 
-#: ucp/Presencestate.class.php:181 ucp/Presencestate.class.php:191
-#: ucp/Presencestate.class.php:230
+#: ucp/Presencestate.class.php:182 ucp/Presencestate.class.php:192
+#: ucp/Presencestate.class.php:231
 msgid "Presence"
 msgstr "حضور"
 
-#: ucp/Presencestate.class.php:264
+#: ucp/Presencestate.class.php:265
 msgid "Presence Settings"
 msgstr ""
 
@@ -136,7 +136,7 @@ msgstr ""
 msgid "Presence State"
 msgstr "وضعیت حضور"
 
-#: ucp/Presencestate.class.php:212
+#: ucp/Presencestate.class.php:213
 msgid "Presence State is not enabled for this user."
 msgstr ""
 
@@ -156,7 +156,7 @@ msgstr "نوع وضعیت"
 msgid "Submit"
 msgstr "ثبت"
 
-#: ucp/Presencestate.class.php:216
+#: ucp/Presencestate.class.php:217
 msgid "This user doesn't have a default extension."
 msgstr ""
 
